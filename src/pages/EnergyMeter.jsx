@@ -55,6 +55,8 @@ const FLOW_METERS = [
       { tag: "flow_meter_lt1", label: "SW Mezanine Lt 1" ,    model: "white"},
       { tag: "flow_meter_lt2", label: "SW Mezanine Lt 2" ,    model: "white"},
       { tag: "flow_meter_SW_Lapi1", label: "SW Lapi 1" ,    model: "white"},
+      { tag: "flow_meter_WWTP_Lapi1", label: "WWTP Lapi 1" ,    model: "white"},
+      { tag: "flow_meter_PDAM_Lapi1", label: "PDAM Lapi 1" ,    model: "white"},
 ];
 
 const POWER_METERS = [

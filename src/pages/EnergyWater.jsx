@@ -49,6 +49,10 @@ const METERS = [
   { key: "PDAM_Supplay", label: "Domestic_Output", colorLight:  "#1e90ff", colorDark: "#00bfff" },
   { key: "Mezzanine_lt1", label: "SW Mezzanine Lt1", colorLight:  "#ff1ebc", colorDark: "#ff1ebc" },
   { key: "Mezzanine_lt2", label: "SW Mezzanine Lt2", colorLight:  "#ff781e", colorDark: "#ff781e" },
+  { key: "SW_Lapi1", label: "SW Lapi1", colorLight:  "#cb1eff", colorDark: "#cb1eff" },
+  { key: "WWTP_Lapi1", label: "WWTP", colorLight:  "#1e22ff", colorDark: "#1e22ff" },
+  { key: "PDAM_Lapi1", label: "PDAM", colorLight:  "#c3ff1e", colorDark: "#c3ff1e" },
+
 
   // { key: "PWG_Return", label: "PW_Input", colorLight: "#e77b23", colorDark: "#e77b23" }, 
 
