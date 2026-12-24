@@ -47,6 +47,7 @@ const METERS = [
   { key: "trane2", label: "Train 2", colorLight: "#cd3232", colorDark: "#cd3232" },
   { key: "SW_Supplay", label: "SoftWater_Output", colorLight:  "#32cd32", colorDark: "#00ff00" },
   { key: "PDAM_Supplay", label: "Domestic_Output", colorLight:  "#1e90ff", colorDark: "#00bfff" },
+  { key: "Domestic_Gd_Umum", label: "Domestic Gd.Umum", colorLight:  "#640000", colorDark: "#640000" },
   { key: "Mezzanine_lt1", label: "SW Mezzanine Lt1", colorLight:  "#ff1ebc", colorDark: "#ff1ebc" },
   { key: "Mezzanine_lt2", label: "SW Mezzanine Lt2", colorLight:  "#ff781e", colorDark: "#ff781e" },
   { key: "SW_Lapi1", label: "SW Lapi1", colorLight:  "#cb1eff", colorDark: "#cb1eff" },
