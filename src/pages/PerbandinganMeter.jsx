@@ -753,7 +753,7 @@ function PerbandinganMeter() {
             {ranking.map((r, idx) => (
               <div key={r.key} className="flex items-center gap-3">
                 <span className="text-text w-6">{idx + 1}.</span>
-                <span className="text-text w-32 truncate">{r.label}</span>
+                <span className="text-text w-40 truncate">{r.label}</span>
                 <div
                   className="flex-1 rounded h-4 overflow-hidden"
                   style={{ background: isDarkMode ? "#333333" : "#e5e7eb" }}
