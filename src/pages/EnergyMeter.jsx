@@ -464,10 +464,11 @@ function BlueFlowMeterDisplay({ uid, label, flow, status, total, unit = "m³/h" 
 
           {/* Original blue-model LCD layout */}
           <g fontFamily="'Segmen7', 'Courier New', monospace" fill="#263322" opacity="0.9">
-            <text x="270" y="290" fontSize="18" fontWeight="700" fill="#525252">Flow</text>
-            <text x="380" y="290" fontSize="18" fontWeight="700" fill="#525252">{flowText} {unit}</text>
+           
             <text x="270" y="335" fontSize="18" fontWeight="700" fill="#525252">NET</text>
             <text x="380" y="335" fontSize="18" fontWeight="700" fill="#525252">{totalText} m³</text>
+             <text x="270" y="290" fontSize="18" fontWeight="700" fill="#525252">Flow</text>
+            <text x="380" y="290" fontSize="18" fontWeight="700" fill="#525252">{flowText} {unit}</text>
           </g>
 
           {/* Grey keypad from the original blue design */}
