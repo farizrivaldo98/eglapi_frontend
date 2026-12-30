@@ -50,7 +50,7 @@ const FLOW_METERS = [
   { tag: "SW_Supplay", label: "SW_Supplay" ,    model: "blue"},
   // { tag: "PWG_Return", label: "PWG_Input" },
   { tag: "PDAM_Supplay", label: "PDAM_Supplay" ,    model: "blue"},
-  { tag: "Domestic_Umum", label: "Domestik Gd Umum" ,    model: "blue"},
+  { tag: "Domestic_Umum", label: "Domestik Gd Umum" ,    model: "white"},
     { tag: "flow_meter_1", label: "PWG Train 1",    model: "white"},
       { tag: "flow_meter_2", label: "PWG Train 2" ,    model: "white"},
       { tag: "flow_meter_lt1", label: "SW Mezanine Lt 1" ,    model: "white"},
